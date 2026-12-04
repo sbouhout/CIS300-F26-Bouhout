@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order now | Tresparo</title>
+    <meta name="description" content="Place your order for handcrafted drinks and homemade pastries at Tresparo Cafe and Bakery.">
+    <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+    <header>
+         <div class="logo">
+            <img src="logo.jpeg" alt="Tresparo Logo">
+        </div>
+
+
+        <h1>Tresparo</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html">Order Now</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    
+     
+
+    <main>
+        <h2 class="page-title">Place Your Order</h2>
+        <p class="page-intro">
+            Fill out the form below to place your order!
+        </p>
+
+    <form action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for ="item"> Select an item from the menu:</label>
+        <select id="item" name="item" required>
+            <option value="cookie-butter-latte">Iced Cookie Butter Latte</option>
+            <option value="spanish-latte">Iced Spanish Latte</option>
+            <option value="matcha">Iced Matcha Latte</option>
+            <option value="cheesecake">Mini Oreo Cheesecake</option>
+        </select>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+
+        <label for="message">Additional Requests:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <input type="submit" class="button" value="Place Order">
+    </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tresparo. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">Terms</a>
+            <a href="mailto:sbouhout@asu.edu">Email</a>
+        </div>
+    </footer>
+</body>
+</html>

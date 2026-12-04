@@ -1,19 +1,16 @@
 header{
-    background-color: #af4a22;
+    background-color: #7a2300;
     display: flex;
     align-items: center;
     padding: 15px 25px;
     gap: 15px;
 }
 
-.logo{
+header .logo img {
     width: 65px;
     height: 65px;
-    border: 2px solid black;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color:#000000;
+    object-fit: contain;
+    display: block;
 }
 
 body{
@@ -54,6 +51,9 @@ main{
     display: flex;
     align-items: stretch;
     gap: 35px;
+    justify-content: space-around;
+    min-height: 600px;
+    margin: 30px 0;
 }
 
 .welcome {
@@ -85,7 +85,7 @@ main{
 
 .button {
     display: inline-block;
-    background-color: #af4a22;
+    background-color: #7a2300;
     color: black;
     font-weight: bold;
     padding: 12px 25px;
@@ -94,22 +94,24 @@ main{
 }
 
 .button:hover{
-    background-color: #558b61;
+    background-color: #526849;
 }
 
-
-
-.home-image{
-    width: 50%;
-    height: 350px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: grey;
-    border: 2px solid black;
-    color: black;
-    font-weight: bold;
+.home-video{
+    text-align: center;
+    padding: 30px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    
 }
+
+.home-video video{
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
 footer{
     background-color:aliceblue;
     padding: 20px;
@@ -117,6 +119,10 @@ footer{
     justify-content: space-between;
     align-items: center;
     font-size: 14px;
+    clear: both;
+    margin-top: 30px;
+    padding: 20px;
+    position: relative;
 }
 
 
@@ -139,6 +145,8 @@ footer{
     text-align: center;
     color: #7a2300;
     font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 40px 0 25px;
 }
 
 .menu-table {
@@ -164,39 +172,169 @@ footer{
     background-color: #f2e5dc;
 }
 
+.drinks{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 0 auto;
+    max-width: 1000px;
+}
 
+.desserts {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 40px;
+}
+
+.menu-item {
+    text-align: center;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+}
+
+.menu-item p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.desserts .menu-item {
+    width: 300px;
+}
+
+/* order now page css */
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 30px auto;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+label{
+    font-weight: bold;
+    color:#558b61;
+}
+
+input[type="submit"] {
+    background-color: #af4a22;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    input:hover {
+        background-color: #7a2300;
+    }
+}
 /* about us page css */
+
 
 .about-content {
     display: flex;
-    align-items: stretch;
-    gap: 35px;
-    margin-top: 30px;
-}
-
-.about-image {
-    width: 50%;
-    min-height: 350px;
-    background-color: grey;
-    border: 2px solid black;
-    display: flex;
     align-items: center;
-    justify-content: center;
-    font-weight: bold;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #F3E5DA;
+    border-radius: 10px;
+    box-sizing: border-box;
 }
 
 .about-text {
     flex: 1;
-    padding: 30px;
-    background-color: #f2e5dc;
+    min-width: 0;
     line-height: 1.8;
 }
 
-.about-text h2 {
-    color: #7a2300;
+.about-text h3 {
+    color: #8B2E0B;
     font-family: Georgia, serif;
+    font-size: 26px;
 }
 
+.about-image {
+    flex: 0 0 240px;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 700px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 200px;
+        flex: none;
+    }
+}
+
+/* contact page css */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 30px auto;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input[type="submit"] {
+    background-color: #af4a22;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+label{
+    font-weight: bold;
+    color:#558b61;
+}
+
+.page-outro {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.external-link {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+}
 
 /* responsive design */
 
